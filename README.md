@@ -106,7 +106,8 @@ python main.py
 Project Structure
 
 course-recommendation-system/
-│
+
+
 ├── data/
 
 ├── notebooks/

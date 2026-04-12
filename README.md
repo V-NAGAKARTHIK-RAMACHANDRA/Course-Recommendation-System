@@ -108,11 +108,17 @@ Project Structure
 course-recommendation-system/
 │
 ├── data/
+
 ├── notebooks/
+
 ├── src/
+
 ├── models/
+
 ├── requirements.txt
+
 ├── main.py
+
 └── README.md
 
 Conclusion
